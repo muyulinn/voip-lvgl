@@ -1,0 +1,10 @@
+.vscode/
+.claude/
+build/
+*.o
+*.a
+*.so
+.mcp.json
+build_asan
+build_dbg
+opensource-projects
